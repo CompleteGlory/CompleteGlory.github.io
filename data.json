@@ -1,0 +1,226 @@
+{
+  "updated": "2026-12-08T11:02Z",
+  "contributions_last_year": 501,
+  "commits_last_year": 391,
+  "merged": 22,
+  "open": 5,
+  "repos": [
+    {
+      "name": "simonoppowa/OpenNutriTracker",
+      "url": "https://github.com/simonoppowa/OpenNutriTracker",
+      "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
+      "stars": 3167,
+      "merged": 0,
+      "open": 1,
+      "latest": "2026-11-14T06:51:47Z",
+      "prs": [
+        {
+          "title": "fix(edit-meal): keep typed values when an Open Food Facts food is edited",
+          "url": "https://github.com/simonoppowa/OpenNutriTracker/pull/1655",
+          "status": "open",
+          "date": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "name": "zulip/zulip-flutter",
+      "url": "https://github.com/zulip/zulip-flutter",
+      "description": "Zulip mobile apps for Android and iOS, using Flutter.",
+      "stars": 486,
+      "merged": 0,
+      "open": 2,
+      "latest": "2026-11-07T13:59:38Z",
+      "prs": [
+        {
+          "title": "notif: Remove individual read messages from Android notifications",
+          "url": "https://github.com/zulip/zulip-flutter/pull/2518",
+          "status": "open",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Reaction chip label width",
+          "url": "https://github.com/zulip/zulip-flutter/pull/2440",
+          "status": "open",
+          "date": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "name": "Shawket4/madar",
+      "url": "https://github.com/Shawket4/madar",
+      "description": "",
+      "stars": 0,
+      "merged": 6,
+      "open": 2,
+      "latest": "2026-10-19T14:29:02Z",
+      "prs": [
+        {
+          "title": "Dashboard: restore six strings the web sync dropped (main's CI is red)",
+          "url": "https://github.com/Shawket4/madar/pull/22",
+          "status": "open",
+          "date": "2026-10-19"
+        },
+        {
+          "title": "Kitchen: counter orders and Send to kitchen reach the KDS; chime; no reopened tickets",
+          "url": "https://github.com/Shawket4/madar/pull/21",
+          "status": "open",
+          "date": "2026-10-19"
+        },
+        {
+          "title": "Order ready over the LAN; no ghost rounds on the kitchen board",
+          "url": "https://github.com/Shawket4/madar/pull/20",
+          "status": "merged",
+          "date": "2026-10-18"
+        },
+        {
+          "title": "iOS releases: archive unsigned, sign only at the App Store export",
+          "url": "https://github.com/Shawket4/madar/pull/19",
+          "status": "merged",
+          "date": "2026-10-18"
+        },
+        {
+          "title": "Madar Kitchen: no accounts, LAN → stream → FCM, on main",
+          "url": "https://github.com/Shawket4/madar/pull/11",
+          "status": "merged",
+          "date": "2026-10-13"
+        },
+        {
+          "title": "Dawam by Madar: the staff app, with TestFlight on merge",
+          "url": "https://github.com/Shawket4/madar/pull/7",
+          "status": "merged",
+          "date": "2026-09-25"
+        },
+        {
+          "title": "Fix stale \"Printed at\" timestamp on the till report",
+          "url": "https://github.com/Shawket4/madar/pull/6",
+          "status": "merged",
+          "date": "2026-09-16"
+        },
+        {
+          "title": "Real order number on reprint, redesigned receipt header, live Done card sync state",
+          "url": "https://github.com/Shawket4/madar/pull/4",
+          "status": "merged",
+          "date": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "name": "Shawket4/MadarDashboard",
+      "url": "https://github.com/Shawket4/MadarDashboard",
+      "description": "",
+      "stars": 0,
+      "merged": 7,
+      "open": 0,
+      "latest": "2026-10-11T07:54:45Z",
+      "prs": [
+        {
+          "title": "Users: a kitchen has no accounts; client knows /auth/device-session",
+          "url": "https://github.com/Shawket4/MadarDashboard/pull/19",
+          "status": "merged",
+          "date": "2026-10-13"
+        },
+        {
+          "title": "Warehouses: stock-only locations and dispatched/received transfers",
+          "url": "https://github.com/Shawket4/MadarDashboard/pull/10",
+          "status": "merged",
+          "date": "2026-10-09"
+        },
+        {
+          "title": "Branch setup: draw a branch's devices, printers and kitchen sections, and how they talk",
+          "url": "https://github.com/Shawket4/MadarDashboard/pull/9",
+          "status": "merged",
+          "date": "2026-10-09"
+        },
+        {
+          "title": "scope: a period is never null, so \"custom\" without dates cannot blank a report",
+          "url": "https://github.com/Shawket4/MadarDashboard/pull/8",
+          "status": "merged",
+          "date": "2026-09-25"
+        },
+        {
+          "title": "insights: bring back the menu-engineering quadrant",
+          "url": "https://github.com/Shawket4/MadarDashboard/pull/6",
+          "status": "merged",
+          "date": "2026-09-21"
+        },
+        {
+          "title": "reports: Financial/Inventory/Operations split, 5 new report UIs, revenue upgrades",
+          "url": "https://github.com/Shawket4/MadarDashboard/pull/5",
+          "status": "merged",
+          "date": "2026-09-18"
+        },
+        {
+          "title": "bundles: suggest frequently ordered together items",
+          "url": "https://github.com/Shawket4/MadarDashboard/pull/4",
+          "status": "merged",
+          "date": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "name": "fixerEgypt/fixer-app",
+      "url": "https://github.com/fixerEgypt/fixer-app",
+      "description": "",
+      "stars": 0,
+      "merged": 9,
+      "open": 0,
+      "latest": "2024-04-05T10:24:24Z",
+      "prs": [
+        {
+          "title": "Development",
+          "url": "https://github.com/fixerEgypt/fixer-app/pull/9",
+          "status": "merged",
+          "date": "2024-04-05"
+        },
+        {
+          "title": "Development",
+          "url": "https://github.com/fixerEgypt/fixer-app/pull/8",
+          "status": "merged",
+          "date": "2024-04-05"
+        },
+        {
+          "title": "Development",
+          "url": "https://github.com/fixerEgypt/fixer-app/pull/7",
+          "status": "merged",
+          "date": "2024-04-04"
+        },
+        {
+          "title": "Development",
+          "url": "https://github.com/fixerEgypt/fixer-app/pull/6",
+          "status": "merged",
+          "date": "2024-04-02"
+        },
+        {
+          "title": "Development",
+          "url": "https://github.com/fixerEgypt/fixer-app/pull/5",
+          "status": "merged",
+          "date": "2024-04-02"
+        },
+        {
+          "title": "Development",
+          "url": "https://github.com/fixerEgypt/fixer-app/pull/4",
+          "status": "merged",
+          "date": "2024-04-02"
+        },
+        {
+          "title": "Development",
+          "url": "https://github.com/fixerEgypt/fixer-app/pull/3",
+          "status": "merged",
+          "date": "2024-03-31"
+        },
+        {
+          "title": "navigation and colors added",
+          "url": "https://github.com/fixerEgypt/fixer-app/pull/2",
+          "status": "merged",
+          "date": "2024-03-31"
+        },
+        {
+          "title": "Development",
+          "url": "https://github.com/fixerEgypt/fixer-app/pull/1",
+          "status": "merged",
+          "date": "2024-03-30"
+        }
+      ]
+    }
+  ]
+}
