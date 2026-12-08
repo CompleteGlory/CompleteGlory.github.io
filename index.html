@@ -5,6 +5,7 @@
 <title>Magd Kamal · Mobile Engineer (Flutter & iOS)</title>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="Magd Kamal, mobile engineer in Cairo. Flutter and native iOS. Riff and Stoop are live on the App Store." />
+<link rel="canonical" href="https://completeglory.github.io/" />
 <meta property="og:title" content="Magd Kamal · Mobile Engineer" />
 <meta property="og:description" content="Flutter and native iOS. Riff and Stoop are live on the App Store." />
 <meta property="og:image" content="https://completeglory.github.io/assets/magd-headshot.jpg" />
@@ -484,7 +485,8 @@
 (async () => {
   let data;
   try {
-    const res = await fetch("data.json", { cache: "no-cache" });
+    // Absolute so the Railway copy of this page reads the same nightly-refreshed data.
+    const res = await fetch("https://completeglory.github.io/data.json", { cache: "no-cache" });
     if (!res.ok) return;
     data = await res.json();
   } catch { return; }
