@@ -1,59 +1,25 @@
 {
-  "updated": "2026-12-19T09:23Z",
-  "contributions_last_year": 483,
+  "updated": "2026-12-19T17:11Z",
+  "contributions_last_year": 484,
   "commits_last_year": 377,
   "merged": 24,
-  "open": 3,
+  "open": 4,
   "repos": [
-    {
-      "name": "simonoppowa/OpenNutriTracker",
-      "url": "https://github.com/simonoppowa/OpenNutriTracker",
-      "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
-      "stars": 3252,
-      "merged": 0,
-      "open": 1,
-      "latest": "2026-11-14T06:51:47Z",
-      "prs": [
-        {
-          "title": "fix(edit-meal): keep typed values when an Open Food Facts food is edited",
-          "url": "https://github.com/simonoppowa/OpenNutriTracker/pull/1655",
-          "status": "open",
-          "date": "2026-11-14"
-        }
-      ]
-    },
-    {
-      "name": "zulip/zulip-flutter",
-      "url": "https://github.com/zulip/zulip-flutter",
-      "description": "Zulip mobile apps for Android and iOS, using Flutter.",
-      "stars": 491,
-      "merged": 0,
-      "open": 2,
-      "latest": "2026-11-07T13:59:38Z",
-      "prs": [
-        {
-          "title": "notif: Remove individual read messages from Android notifications",
-          "url": "https://github.com/zulip/zulip-flutter/pull/2518",
-          "status": "open",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "Reaction chip label width",
-          "url": "https://github.com/zulip/zulip-flutter/pull/2440",
-          "status": "open",
-          "date": "2026-08-24"
-        }
-      ]
-    },
     {
       "name": "Shawket4/madar",
       "url": "https://github.com/Shawket4/madar",
       "description": "",
       "stars": 0,
       "merged": 8,
-      "open": 0,
-      "latest": "2026-10-19T14:29:02Z",
+      "open": 1,
+      "latest": "2026-12-19T17:02:59Z",
       "prs": [
+        {
+          "title": "Tayar: the delivery rider's app, on mock data",
+          "url": "https://github.com/Shawket4/madar/pull/59",
+          "status": "open",
+          "date": "2026-12-19"
+        },
         {
           "title": "Dashboard: restore six strings the web sync dropped (main's CI is red)",
           "url": "https://github.com/Shawket4/madar/pull/22",
@@ -101,6 +67,46 @@
           "url": "https://github.com/Shawket4/madar/pull/4",
           "status": "merged",
           "date": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "name": "simonoppowa/OpenNutriTracker",
+      "url": "https://github.com/simonoppowa/OpenNutriTracker",
+      "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
+      "stars": 3254,
+      "merged": 0,
+      "open": 1,
+      "latest": "2026-11-14T06:51:47Z",
+      "prs": [
+        {
+          "title": "fix(edit-meal): keep typed values when an Open Food Facts food is edited",
+          "url": "https://github.com/simonoppowa/OpenNutriTracker/pull/1655",
+          "status": "open",
+          "date": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "name": "zulip/zulip-flutter",
+      "url": "https://github.com/zulip/zulip-flutter",
+      "description": "Zulip mobile apps for Android and iOS, using Flutter.",
+      "stars": 491,
+      "merged": 0,
+      "open": 2,
+      "latest": "2026-11-07T13:59:38Z",
+      "prs": [
+        {
+          "title": "notif: Remove individual read messages from Android notifications",
+          "url": "https://github.com/zulip/zulip-flutter/pull/2518",
+          "status": "open",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Reaction chip label width",
+          "url": "https://github.com/zulip/zulip-flutter/pull/2440",
+          "status": "open",
+          "date": "2026-08-24"
         }
       ]
     },
