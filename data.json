@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T19:50Z",
-  "contributions_last_year": 509,
-  "commits_last_year": 401,
-  "merged": 22,
-  "open": 5,
+  "updated": "2026-12-19T00:38Z",
+  "contributions_last_year": 475,
+  "commits_last_year": 369,
+  "merged": 23,
+  "open": 4,
   "repos": [
     {
       "name": "simonoppowa/OpenNutriTracker",
@@ -26,7 +26,7 @@
       "name": "zulip/zulip-flutter",
       "url": "https://github.com/zulip/zulip-flutter",
       "description": "Zulip mobile apps for Android and iOS, using Flutter.",
-      "stars": 490,
+      "stars": 491,
       "merged": 0,
       "open": 2,
       "latest": "2026-11-07T13:59:38Z",
@@ -50,15 +50,15 @@
       "url": "https://github.com/Shawket4/madar",
       "description": "",
       "stars": 0,
-      "merged": 6,
-      "open": 2,
+      "merged": 7,
+      "open": 1,
       "latest": "2026-10-19T14:29:02Z",
       "prs": [
         {
           "title": "Dashboard: restore six strings the web sync dropped (main's CI is red)",
           "url": "https://github.com/Shawket4/madar/pull/22",
-          "status": "open",
-          "date": "2026-10-19"
+          "status": "merged",
+          "date": "2026-12-18"
         },
         {
           "title": "Kitchen: counter orders and Send to kitchen reach the KDS; chime; no reopened tickets",
