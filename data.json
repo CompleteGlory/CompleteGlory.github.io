@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-19T00:38Z",
-  "contributions_last_year": 475,
-  "commits_last_year": 369,
-  "merged": 23,
-  "open": 4,
+  "updated": "2026-12-19T09:23Z",
+  "contributions_last_year": 483,
+  "commits_last_year": 377,
+  "merged": 24,
+  "open": 3,
   "repos": [
     {
       "name": "simonoppowa/OpenNutriTracker",
       "url": "https://github.com/simonoppowa/OpenNutriTracker",
       "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
-      "stars": 3251,
+      "stars": 3252,
       "merged": 0,
       "open": 1,
       "latest": "2026-11-14T06:51:47Z",
@@ -50,8 +50,8 @@
       "url": "https://github.com/Shawket4/madar",
       "description": "",
       "stars": 0,
-      "merged": 7,
-      "open": 1,
+      "merged": 8,
+      "open": 0,
       "latest": "2026-10-19T14:29:02Z",
       "prs": [
         {
@@ -63,8 +63,8 @@
         {
           "title": "Kitchen: counter orders and Send to kitchen reach the KDS; chime; no reopened tickets",
           "url": "https://github.com/Shawket4/madar/pull/21",
-          "status": "open",
-          "date": "2026-10-19"
+          "status": "merged",
+          "date": "2026-12-19"
         },
         {
           "title": "Order ready over the LAN; no ghost rounds on the kitchen board",
