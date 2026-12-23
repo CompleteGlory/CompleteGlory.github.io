@@ -1,69 +1,10 @@
 {
-  "updated": "2026-12-23T10:21Z",
-  "contributions_last_year": 484,
-  "commits_last_year": 375,
-  "merged": 24,
-  "open": 5,
+  "updated": "2026-12-23T19:05Z",
+  "contributions_last_year": 449,
+  "commits_last_year": 352,
+  "merged": 17,
+  "open": 4,
   "repos": [
-    {
-      "name": "Shawket4/MadarDashboard",
-      "url": "https://github.com/Shawket4/MadarDashboard",
-      "description": "",
-      "stars": 0,
-      "merged": 7,
-      "open": 1,
-      "latest": "2026-12-20T21:07:34Z",
-      "prs": [
-        {
-          "title": "Riders page and a Delivery zones entry (Tayar)",
-          "url": "https://github.com/Shawket4/MadarDashboard/pull/77",
-          "status": "open",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "Users: a kitchen has no accounts; client knows /auth/device-session",
-          "url": "https://github.com/Shawket4/MadarDashboard/pull/19",
-          "status": "merged",
-          "date": "2026-10-13"
-        },
-        {
-          "title": "Warehouses: stock-only locations and dispatched/received transfers",
-          "url": "https://github.com/Shawket4/MadarDashboard/pull/10",
-          "status": "merged",
-          "date": "2026-10-09"
-        },
-        {
-          "title": "Branch setup: draw a branch's devices, printers and kitchen sections, and how they talk",
-          "url": "https://github.com/Shawket4/MadarDashboard/pull/9",
-          "status": "merged",
-          "date": "2026-10-09"
-        },
-        {
-          "title": "scope: a period is never null, so \"custom\" without dates cannot blank a report",
-          "url": "https://github.com/Shawket4/MadarDashboard/pull/8",
-          "status": "merged",
-          "date": "2026-09-25"
-        },
-        {
-          "title": "insights: bring back the menu-engineering quadrant",
-          "url": "https://github.com/Shawket4/MadarDashboard/pull/6",
-          "status": "merged",
-          "date": "2026-09-21"
-        },
-        {
-          "title": "reports: Financial/Inventory/Operations split, 5 new report UIs, revenue upgrades",
-          "url": "https://github.com/Shawket4/MadarDashboard/pull/5",
-          "status": "merged",
-          "date": "2026-09-18"
-        },
-        {
-          "title": "bundles: suggest frequently ordered together items",
-          "url": "https://github.com/Shawket4/MadarDashboard/pull/4",
-          "status": "merged",
-          "date": "2026-09-15"
-        }
-      ]
-    },
     {
       "name": "Shawket4/madar",
       "url": "https://github.com/Shawket4/madar",
@@ -133,7 +74,7 @@
       "name": "simonoppowa/OpenNutriTracker",
       "url": "https://github.com/simonoppowa/OpenNutriTracker",
       "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
-      "stars": 3285,
+      "stars": 3290,
       "merged": 0,
       "open": 1,
       "latest": "2026-11-14T06:51:47Z",
