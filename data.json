@@ -1,59 +1,31 @@
 {
-  "updated": "2026-12-25T01:25Z",
-  "contributions_last_year": 470,
+  "updated": "2026-12-25T10:45Z",
+  "contributions_last_year": 472,
   "commits_last_year": 373,
   "merged": 17,
-  "open": 3,
+  "open": 5,
   "repos": [
-    {
-      "name": "simonoppowa/OpenNutriTracker",
-      "url": "https://github.com/simonoppowa/OpenNutriTracker",
-      "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
-      "stars": 3297,
-      "merged": 0,
-      "open": 1,
-      "latest": "2026-11-14T06:51:47Z",
-      "prs": [
-        {
-          "title": "fix(edit-meal): keep typed values when an Open Food Facts food is edited",
-          "url": "https://github.com/simonoppowa/OpenNutriTracker/pull/1655",
-          "status": "open",
-          "date": "2026-11-14"
-        }
-      ]
-    },
-    {
-      "name": "zulip/zulip-flutter",
-      "url": "https://github.com/zulip/zulip-flutter",
-      "description": "Zulip mobile apps for Android and iOS, using Flutter.",
-      "stars": 495,
-      "merged": 0,
-      "open": 2,
-      "latest": "2026-11-07T13:59:38Z",
-      "prs": [
-        {
-          "title": "notif: Remove individual read messages from Android notifications",
-          "url": "https://github.com/zulip/zulip-flutter/pull/2518",
-          "status": "open",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "Reaction chip label width",
-          "url": "https://github.com/zulip/zulip-flutter/pull/2440",
-          "status": "open",
-          "date": "2026-08-24"
-        }
-      ]
-    },
     {
       "name": "Shawket4/madar",
       "url": "https://github.com/Shawket4/madar",
       "description": "",
       "stars": 0,
       "merged": 8,
-      "open": 0,
-      "latest": "2026-10-19T14:29:02Z",
+      "open": 2,
+      "latest": "2026-12-25T07:13:52Z",
       "prs": [
+        {
+          "title": "Kitchen 0.1.8: a demo without a shop, and its own icon",
+          "url": "https://github.com/Shawket4/madar/pull/79",
+          "status": "open",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Releases: Tayar from main, and What's new written from the commit names",
+          "url": "https://github.com/Shawket4/madar/pull/78",
+          "status": "open",
+          "date": "2026-12-25"
+        },
         {
           "title": "Dashboard: restore six strings the web sync dropped (main's CI is red)",
           "url": "https://github.com/Shawket4/madar/pull/22",
@@ -101,6 +73,46 @@
           "url": "https://github.com/Shawket4/madar/pull/4",
           "status": "merged",
           "date": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "name": "simonoppowa/OpenNutriTracker",
+      "url": "https://github.com/simonoppowa/OpenNutriTracker",
+      "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
+      "stars": 3298,
+      "merged": 0,
+      "open": 1,
+      "latest": "2026-11-14T06:51:47Z",
+      "prs": [
+        {
+          "title": "fix(edit-meal): keep typed values when an Open Food Facts food is edited",
+          "url": "https://github.com/simonoppowa/OpenNutriTracker/pull/1655",
+          "status": "open",
+          "date": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "name": "zulip/zulip-flutter",
+      "url": "https://github.com/zulip/zulip-flutter",
+      "description": "Zulip mobile apps for Android and iOS, using Flutter.",
+      "stars": 495,
+      "merged": 0,
+      "open": 2,
+      "latest": "2026-11-07T13:59:38Z",
+      "prs": [
+        {
+          "title": "notif: Remove individual read messages from Android notifications",
+          "url": "https://github.com/zulip/zulip-flutter/pull/2518",
+          "status": "open",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Reaction chip label width",
+          "url": "https://github.com/zulip/zulip-flutter/pull/2440",
+          "status": "open",
+          "date": "2026-08-24"
         }
       ]
     },
