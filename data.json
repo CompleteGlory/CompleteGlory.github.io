@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-28T01:18Z",
-  "contributions_last_year": 472,
+  "updated": "2026-12-28T11:48Z",
+  "contributions_last_year": 473,
   "commits_last_year": 373,
   "merged": 18,
-  "open": 4,
+  "open": 5,
   "repos": [
     {
       "name": "Shawket4/madar",
@@ -11,9 +11,15 @@
       "description": "",
       "stars": 0,
       "merged": 8,
-      "open": 2,
-      "latest": "2026-12-25T07:13:52Z",
+      "open": 3,
+      "latest": "2026-12-28T08:43:06Z",
       "prs": [
+        {
+          "title": "Dawam 1.2.4: the location notice says it is used with the app closed",
+          "url": "https://github.com/Shawket4/madar/pull/80",
+          "status": "open",
+          "date": "2026-12-28"
+        },
         {
           "title": "Kitchen 0.1.8: a demo without a shop, and its own icon",
           "url": "https://github.com/Shawket4/madar/pull/79",
@@ -80,7 +86,7 @@
       "name": "simonoppowa/OpenNutriTracker",
       "url": "https://github.com/simonoppowa/OpenNutriTracker",
       "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
-      "stars": 3310,
+      "stars": 3311,
       "merged": 1,
       "open": 0,
       "latest": "2026-11-14T06:51:47Z",
