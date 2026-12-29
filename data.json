@@ -1,36 +1,42 @@
 {
-  "updated": "2026-12-29T07:20Z",
-  "contributions_last_year": 473,
-  "commits_last_year": 373,
-  "merged": 18,
-  "open": 5,
+  "updated": "2026-12-29T17:23Z",
+  "contributions_last_year": 489,
+  "commits_last_year": 388,
+  "merged": 22,
+  "open": 2,
   "repos": [
     {
       "name": "Shawket4/madar",
       "url": "https://github.com/Shawket4/madar",
       "description": "",
       "stars": 0,
-      "merged": 8,
-      "open": 3,
-      "latest": "2026-12-28T08:43:06Z",
+      "merged": 12,
+      "open": 0,
+      "latest": "2026-12-29T08:43:53Z",
       "prs": [
         {
-          "title": "Dawam 1.2.4: the location notice says it is used with the app closed",
+          "title": "POS: the till and its screens take the dashboard's look",
+          "url": "https://github.com/Shawket4/madar/pull/84",
+          "status": "merged",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Dawam 1.2.5: the location notice, and \"Allow all the time\" on Android",
           "url": "https://github.com/Shawket4/madar/pull/80",
-          "status": "open",
-          "date": "2026-12-28"
+          "status": "merged",
+          "date": "2026-12-29"
         },
         {
           "title": "Kitchen 0.1.8: a demo without a shop, and its own icon",
           "url": "https://github.com/Shawket4/madar/pull/79",
-          "status": "open",
-          "date": "2026-12-25"
+          "status": "merged",
+          "date": "2026-12-29"
         },
         {
           "title": "Releases: Tayar from main, and What's new written from the commit names",
           "url": "https://github.com/Shawket4/madar/pull/78",
-          "status": "open",
-          "date": "2026-12-25"
+          "status": "merged",
+          "date": "2026-12-29"
         },
         {
           "title": "Dashboard: restore six strings the web sync dropped (main's CI is red)",
@@ -86,7 +92,7 @@
       "name": "simonoppowa/OpenNutriTracker",
       "url": "https://github.com/simonoppowa/OpenNutriTracker",
       "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
-      "stars": 3323,
+      "stars": 3327,
       "merged": 1,
       "open": 0,
       "latest": "2026-11-14T06:51:47Z",
